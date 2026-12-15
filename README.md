@@ -23,6 +23,10 @@ These are technologies visible in the repositories, not a claim of production ex
 
 Project statuses describe the public source inspected; they do not imply a live deployment. See each project README for what works, what is sample-only, and what remains planned.
 
+## Suggested profile pins
+
+Pin **LIFEOS** as the flagship product direction, **Service Health Dashboard** as the strongest currently functional engineering sample, and **Workflow Platform** plus **Public Data Explorer** to show frontend/full-stack and data-discovery work. Keep each pinned README transparent about prototype limits. These are recommendations only; no repository pins have been changed.
+
 ## GitHub
 
 - [GitHub profile and repositories](https://github.com/WreAckLes)
